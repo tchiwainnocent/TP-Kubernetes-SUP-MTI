@@ -1,0 +1,5 @@
+﻿verification:
+  image: alpine:latest
+  script:
+    - test -f README.md
+    - echo "README trouve"
